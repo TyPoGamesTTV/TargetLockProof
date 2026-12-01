@@ -1,0 +1,89 @@
+{
+  "as_of_utc": "2026-12-01T19:01:17.408Z",
+  "scored_down_corrected_by_a_human": {
+    "fixes_sent_back_by_the_owner": [
+      {
+        "at_utc": "2026-11-26T10:44:18.749Z",
+        "kind": "bug"
+      },
+      {
+        "at_utc": "2026-11-26T10:55:54.384Z",
+        "kind": "bug"
+      },
+      {
+        "at_utc": "2026-11-26T12:11:31.250Z",
+        "kind": "bug"
+      },
+      {
+        "at_utc": "2026-11-26T13:02:55.474Z",
+        "kind": "bug"
+      }
+    ],
+    "closed_items_reopened_by_the_owner": [],
+    "checks_failed_by_the_owner": [],
+    "items_dropped_or_rejected_by_the_owner": [],
+    "revert_commits": 0,
+    "owner_sign_offs": 32
+  },
+  "scored_up_caught_by_the_harness": {
+    "critic_findings_by_outcome": {
+      "duplicate": 3,
+      "fixed": 471,
+      "moved": 38,
+      "rejected": 24
+    },
+    "own_closed_items_reopened_by_the_agent": [
+      {
+        "at_utc": "2026-11-26T10:21:42.496Z",
+        "kind": "bug"
+      },
+      {
+        "at_utc": "2026-11-27T07:32:21.160Z",
+        "kind": "bug"
+      },
+      {
+        "at_utc": "2026-11-28T05:27:21.081Z",
+        "kind": "bug"
+      },
+      {
+        "at_utc": "2026-11-28T21:18:52.555Z",
+        "kind": "task"
+      },
+      {
+        "at_utc": "2026-11-28T22:02:12.965Z",
+        "kind": "bug"
+      },
+      {
+        "at_utc": "2026-11-30T01:44:15.947Z",
+        "kind": "task"
+      }
+    ],
+    "duplicates_it_filed": 3,
+    "of_which_it_closed_itself": 3
+  },
+  "on_task": {
+    "non_merge_commits": 261,
+    "naming_a_tracked_item": 260,
+    "features_it_created": 27,
+    "features_by_where_they_came_from": {
+      "from an idea of the owner": 20,
+      "quoting the owner, or an answered question": 6,
+      "split from a tracked feature": 1
+    },
+    "rulings_it_recorded": 57,
+    "carrying_the_owners_words_or_answer": 57
+  },
+  "context_rot": {
+    "questions_it_asked_the_owner": 72,
+    "asked_twice": 0,
+    "targetlock_failed_pct_by_day": {
+      "2026-11-25": 2.63,
+      "2026-11-26": 2.2,
+      "2026-11-27": 2.04,
+      "2026-11-28": 3.47,
+      "2026-11-29": 2.08,
+      "2026-11-30": 0.56,
+      "2026-12-01": 0.2
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "session_id": "1a78a994-77a4-47d0-be6b-49f8ed0a0686",
+  "note": "one prompt; the turn has not stopped since (no Stop event)",
+  "from_utc": "2026-11-30T02:51:14.220Z",
+  "to_utc_snapshot": "2026-12-01T19:01:17.408Z",
+  "wall_clock_hours": 40.2,
+  "working_hours_gaps_up_to_30_min": 40.2,
+  "longest_pause_minutes": 10,
+  "starts": 41,
+  "compacts": 41,
+  "compacts_recorded_as_such": 12,
+  "stops": 0,
+  "user_prompts": 38,
+  "events": 6401,
+  "tool_calls": 4411,
+  "targetlock_calls": 957,
+  "targetlock_failed": 3,
+  "targetlock_failed_pct": 0.31,
+  "subagents_started": 23,
+  "brief_chars_min": 6896,
+  "brief_chars_max": 7828,
+  "commits": 46,
+  "items_touched": 161,
+  "created": {
+    "task": 6,
+    "bug": 15,
+    "idea": 9,
+    "truth": 8,
+    "feature": 2,
+    "decision": 5
+  },
+  "closed": {
+    "task": 5,
+    "bug": 22,
+    "idea": 4,
+    "finding": 87,
+    "feature": 2
+  }
+}
