@@ -1,0 +1,5 @@
+session,started_utc,last_event_utc,wall_clock_hours,working_hours,compacts,prompts,tool_calls,targetlock_calls,targetlock_failed,longest_turn_hours,model
+58e6931e,2026-11-11T00:44:19.695Z,2026-11-27T11:38:48.670Z,394.9,142.7,40,1013,21561,4336,76,8.9,claude-opus-5-5
+42649897,2026-11-19T09:33:33.686Z,2026-11-19T09:34:30.763Z,0,0,0,0,0,0,0,0,claude-opus-5-5
+d7797873,2026-11-27T11:42:32.473Z,2026-12-01T19:01:17.408Z,103.3,35.2,12,189,3560,864,19,1.9,claude-opus-5-5
+d4d57576,2026-11-28T12:31:48.966Z,2026-11-28T12:31:50.552Z,0,0,0,0,0,0,0,0,claude-opus-5-5

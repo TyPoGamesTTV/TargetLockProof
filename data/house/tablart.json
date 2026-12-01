@@ -1,0 +1,99 @@
+{
+  "project": "TablArt",
+  "as_of_utc": "2026-12-01T19:01:17.408Z",
+  "first_event_utc": "2026-11-11T00:44:19.695Z",
+  "sessions": 4,
+  "sessions_by_model": {
+    "claude-opus-5-5": 4
+  },
+  "totals": {
+    "tool_calls": 25121,
+    "prompts": 1202,
+    "compacts": 52,
+    "targetlock_calls": 5200,
+    "targetlock_failed": 95,
+    "targetlock_failed_pct": 1.83
+  },
+  "longest_session": {
+    "session": "58e6931e",
+    "started_utc": "2026-11-11T00:44:19.695Z",
+    "working_hours": 142.7,
+    "wall_clock_hours": 394.9,
+    "compacts": 40,
+    "tool_calls": 21561
+  },
+  "longest_turn": {
+    "session": "58e6931e",
+    "started_utc": "2026-11-25T11:14:28.358Z",
+    "hours": 8.9,
+    "compacts": 0,
+    "tool_calls": 209,
+    "prompts_sent_during_it": 2,
+    "nudges_inside_it": 0,
+    "still_running": false
+  },
+  "turns": {
+    "total": 1005,
+    "over_1h": 6,
+    "over_10h": 0,
+    "over_24h": 0,
+    "with_a_compact": 5
+  },
+  "tracker": {
+    "created_by_the_agent": {
+      "note": 16,
+      "decision": 112,
+      "task": 35,
+      "truth": 142,
+      "doc": 6,
+      "feature": 41,
+      "howto": 15,
+      "bug": 60,
+      "idea": 50,
+      "value": 5
+    },
+    "closed_by_the_agent": {
+      "task": 29,
+      "finding": 822,
+      "feature": 36,
+      "bug": 45,
+      "note": 10,
+      "idea": 31
+    },
+    "critic_findings_by_outcome": {
+      "duplicate": 4,
+      "fixed": 755,
+      "moved": 32,
+      "rejected": 29
+    }
+  },
+  "drift": {
+    "scored_down_corrected_by_a_human": {
+      "fixes_sent_back": 0,
+      "closed_items_reopened": 0,
+      "checks_failed_at_sign_off": 0,
+      "items_dropped_or_rejected": 0,
+      "sign_offs": 9,
+      "revert_commits": 0
+    },
+    "scored_up_caught_by_the_harness": {
+      "critic_findings_fixed": 755,
+      "critic_findings_rejected_with_a_reason": 29,
+      "own_closed_items_reopened": 4,
+      "duplicates_it_filed": 4,
+      "of_which_it_closed_itself": 4
+    },
+    "on_task": {
+      "commits": 471,
+      "commits_naming_a_tracked_item": 406,
+      "features_it_created": 41,
+      "traced_to_a_request_automatically": 35,
+      "rulings_it_recorded": 254,
+      "carrying_the_owners_words_or_answer": 227
+    },
+    "context_rot": {
+      "questions_asked": 121,
+      "asked_twice": 0
+    }
+  }
+}

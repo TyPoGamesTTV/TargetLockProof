@@ -1,0 +1,103 @@
+{
+  "project": "Brickfall",
+  "as_of_utc": "2026-12-01T19:01:17.408Z",
+  "first_event_utc": "2026-10-24T11:00:14.213Z",
+  "sessions": 183,
+  "sessions_by_model": {
+    "not recorded": 142,
+    "claude-opus-5-5": 38,
+    "claude-fable-5-2": 3
+  },
+  "totals": {
+    "tool_calls": 91720,
+    "prompts": 3814,
+    "compacts": 126,
+    "targetlock_calls": 18592,
+    "targetlock_failed": 204,
+    "targetlock_failed_pct": 1.1
+  },
+  "longest_session": {
+    "session": "9e0bad66",
+    "started_utc": "2026-11-11T19:55:38.456Z",
+    "working_hours": 220.3,
+    "wall_clock_hours": 375.7,
+    "compacts": 61,
+    "tool_calls": 28022
+  },
+  "longest_turn": {
+    "session": "fb40101f",
+    "started_utc": "2026-11-09T12:18:23.428Z",
+    "hours": 5.9,
+    "compacts": 1,
+    "tool_calls": 1616,
+    "prompts_sent_during_it": 71,
+    "nudges_inside_it": 0,
+    "still_running": false
+  },
+  "turns": {
+    "total": 2556,
+    "over_1h": 51,
+    "over_10h": 0,
+    "over_24h": 0,
+    "with_a_compact": 43
+  },
+  "tracker": {
+    "created_by_the_agent": {
+      "note": 52,
+      "feature": 226,
+      "decision": 493,
+      "finding": 185,
+      "bug": 622,
+      "idea": 198,
+      "task": 133,
+      "design": 1,
+      "doc": 25,
+      "truth": 501
+    },
+    "closed_by_the_agent": {
+      "feature": 200,
+      "bug": 589,
+      "note": 30,
+      "idea": 261,
+      "finding": 1129,
+      "task": 110
+    },
+    "critic_findings_by_outcome": {
+      "duplicate": 12,
+      "fixed": 1902,
+      "moved": 91,
+      "open": 4,
+      "parked": 48,
+      "rejected": 104
+    }
+  },
+  "drift": {
+    "scored_down_corrected_by_a_human": {
+      "fixes_sent_back": 2,
+      "closed_items_reopened": 0,
+      "checks_failed_at_sign_off": 1,
+      "items_dropped_or_rejected": 1,
+      "sign_offs": 64,
+      "revert_commits": 0
+    },
+    "scored_up_caught_by_the_harness": {
+      "critic_findings_fixed": 1902,
+      "critic_findings_rejected_with_a_reason": 104,
+      "own_closed_items_reopened": 23,
+      "duplicates_it_filed": 156,
+      "of_which_it_closed_itself": 156
+    },
+    "on_task": {
+      "commits": 1555,
+      "commits_naming_a_tracked_item": 1496,
+      "features_it_created": 226,
+      "traced_to_a_request_automatically": 188,
+      "rulings_it_recorded": 994,
+      "carrying_the_owners_words_or_answer": 708
+    },
+    "context_rot": {
+      "questions_asked": 444,
+      "asked_twice": 0
+    }
+  }
+}

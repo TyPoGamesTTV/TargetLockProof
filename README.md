@@ -82,6 +82,53 @@ tablet, and all were signed off the next day.
 | Asked twice | **0** |
 | TargetLock calls failing, by day | 2.6%, 2.2%, 2.0%, 3.5%, 2.1%, **0.6%**, **0.2%** (lowest on the last two days) |
 
+## Across the house
+
+Colour Studio's run isn't a one-off setup. The same harness runs every active project, so here are all three, over
+everything each has recorded, from its first tracked session to the snapshot.
+
+| | Brickfall | TablArt | Colour Studio |
+|---|---:|---:|---:|
+| Tracked since | Oct 24 | Nov 11 | Oct 26 |
+| Sessions | 183 | 4 | 29 |
+| Tool calls | 91,720 | 25,121 | 41,966 |
+| Compactions | 126 | 52 | 155 |
+| Longest session, working hours (wall clock) | **220.3** (375.7), 61 compactions | 142.7 (394.9), 40 compactions | 132.8 (142.1), 91 compactions |
+| Longest turn | 5.9 h | 8.9 h | **40.2 h**, 41 compactions |
+| Turns over 10 hours | 0 | 0 | 2 |
+| Commits (naming a tracked item) | 1,555 (96.2%) | 471 (86.2%) | 815 (90.7%) |
+| **Corrected by a human (counts against)** | | | |
+| Fixes sent back | 2 | 0 | 25 |
+| Checks failed at sign-off | 1 | 0 | 0 |
+| Items dropped or rejected | 1 | 0 | 5 |
+| Sign-offs | 64 | 9 | 238 |
+| **Caught by the harness (counts for)** | | | |
+| Critic findings fixed (rejected with a reason) | 1,902 (104) | 755 (29) | 1,058 (71) |
+| Its own closed work reopened | 23 | 4 | 16 |
+| Duplicates it filed, all caught and closed by itself | 156 | 4 | 5 |
+| **On task, and context rot** | | | |
+| Features it created, traced to a request automatically | 188 of 226 | 35 of 41 | 97 of 111 |
+| Rulings it recorded, the owners' words found automatically | 708 of 994 | 227 of 254 | 322 of 349 |
+| Questions asked (asked twice) | 444 (0) | 121 (0) | 256 (1) |
+| TargetLock calls failed | 1.1% | 1.8% | 1.7% |
+
+Together: 216 sessions, 158,807 tool calls, 333 compactions, 2,841 commits and 3,715 critic findings fixed, against 27
+fixes sent back by a human in 311 sign-offs.
+
+Reading it fairly:
+
+- **These counts cover each project's whole history,** including the first weeks while TargetLock itself was being built
+  (it started on Brickfall).
+- **The automatic tracing is a lower bound.** It looks for the source in fields and patterns that came in on Nov 10.
+  Older items name their source in their text, which the check doesn't read, so "not found" doesn't mean "no source".
+- **Brickfall's 156 duplicates are a real context-rot signal.** It filed things that already existed. It also caught
+  every one itself.
+- **Colour Studio's 25 send-backs** come from five weeks of a live app tested on real tablets.
+- **A turn** runs from a prompt to the stop that ends it. A stop the harness holds back (to keep the agent on queued
+  work) doesn't end it, but none of the three longest turns had one.
+- **Working hours** count every gap of 30 minutes or less between events. A session left open overnight or for days
+  isn't counted as working through it.
+
 ## The data
 
 | File | What it holds |
@@ -94,6 +141,9 @@ tablet, and all were signed off the next day.
 | `data/tools.csv` | Calls by tool type, for the session and the turn. MCP servers are grouped by server. |
 | `data/commits.csv` | Every commit in the window: time, short hash, type (feat, fix, perf, test, ...), whether it names a tracked item. No messages. |
 | `data/drift-scorecard.json` | The drift scoring above, with the time of each correction. |
+| `data/house/summary.csv` | One row per project: the "Across the house" table. |
+| `data/house/<project>.json` | Each project's totals, longest session and turn, turn counts, tracker work and drift scoring. |
+| `data/house/<project>-sessions.csv` | Every session of that project: start, last event, wall clock and working hours, compactions, prompts, tool calls, TargetLock calls and failures, longest turn, model. |
 | `SHA256SUMS` | Hashes of these files and of the database snapshot they were taken from. |
 
 The files agree with each other. The hourly rows add up to the totals (17,708 tool calls, 3,734 TargetLock calls, 70
