@@ -6,6 +6,10 @@ It was building **Colour Studio**, an Android colouring app by TyPoMooGames. The
 private tracker and MCP server of ours that holds the project's state (bugs, features, decisions, rulings, critic
 findings) outside the model's context.
 
+**This was real work on a real app,** not a benchmark or a demo loop. Colour Studio is in closed testing on Google Play
+with real testers on real tablets, and goes public on **10 December 2026**. Every commit counted here went into it. See
+what's been shipping in the changelog: **https://typomoogames.dev/changelog/**
+
 This repo is here so anyone can check the claims. It holds numbers only: no source code, no prompts, nothing of how
 TargetLock works inside. For more, email **hello@typomoogames.dev**.
 
