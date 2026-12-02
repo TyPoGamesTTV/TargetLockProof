@@ -1,4 +1,4 @@
 project,first_event_utc,sessions,tool_calls,compacts,longest_session_working_hours,longest_session_wall_clock_hours,longest_turn_hours,longest_turn_compacts,turns_over_10h,commits,commits_naming_item_pct,critic_findings_fixed,human_send_backs,human_sign_offs,targetlock_failed_pct
-Brickfall,2026-10-24,183,91720,126,220.3,375.7,5.9,1,0,1555,96.2,1902,2,64,1.1
-TablArt,2026-11-11,4,25121,52,142.7,394.9,8.9,0,0,471,86.2,755,0,9,1.83
-Colour Studio,2026-10-26,29,41966,155,132.8,142.1,40.2,41,2,815,90.7,1058,25,238,1.65
+Brickfall,2026-10-24,183,92887,128,220.3,375.7,5.9,1,0,1571,96.2,1918,2,64,1.14
+TablArt,2026-11-11,4,26038,56,142.7,394.9,8.9,0,0,477,86.4,774,0,9,1.84
+Colour Studio,2026-10-26,29,43907,162,150,159.3,56.9,48,2,826,90.8,1088,25,247,1.54

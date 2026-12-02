@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-01T19:01:17.408Z",
+  "as_of_utc": "2026-12-02T12:09:30.685Z",
   "scored_down_corrected_by_a_human": {
     "fixes_sent_back_by_the_owner": [
       {
@@ -23,14 +23,15 @@
     "checks_failed_by_the_owner": [],
     "items_dropped_or_rejected_by_the_owner": [],
     "revert_commits": 0,
-    "owner_sign_offs": 32
+    "owner_sign_offs": 41
   },
   "scored_up_caught_by_the_harness": {
     "critic_findings_by_outcome": {
       "duplicate": 3,
-      "fixed": 471,
-      "moved": 38,
-      "rejected": 24
+      "fixed": 501,
+      "moved": 43,
+      "open": 4,
+      "rejected": 25
     },
     "own_closed_items_reopened_by_the_agent": [
       {
@@ -58,23 +59,23 @@
         "kind": "task"
       }
     ],
-    "duplicates_it_filed": 3,
-    "of_which_it_closed_itself": 3
+    "duplicates_it_filed": 4,
+    "of_which_it_closed_itself": 4
   },
   "on_task": {
-    "non_merge_commits": 261,
-    "naming_a_tracked_item": 260,
-    "features_it_created": 27,
+    "non_merge_commits": 272,
+    "naming_a_tracked_item": 271,
+    "features_it_created": 28,
     "features_by_where_they_came_from": {
-      "from an idea of the owner": 20,
+      "from an idea of the owner": 21,
       "quoting the owner, or an answered question": 6,
       "split from a tracked feature": 1
     },
-    "rulings_it_recorded": 57,
-    "carrying_the_owners_words_or_answer": 57
+    "rulings_it_recorded": 71,
+    "carrying_the_owners_words_or_answer": 71
   },
   "context_rot": {
-    "questions_it_asked_the_owner": 72,
+    "questions_it_asked_the_owner": 82,
     "asked_twice": 0,
     "targetlock_failed_pct_by_day": {
       "2026-11-25": 2.63,
@@ -83,7 +84,8 @@
       "2026-11-28": 3.47,
       "2026-11-29": 2.08,
       "2026-11-30": 0.56,
-      "2026-12-01": 0.2
+      "2026-12-01": 0.17,
+      "2026-12-02": 0
     }
   }
 }

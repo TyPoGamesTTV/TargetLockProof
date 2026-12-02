@@ -1,17 +1,17 @@
 tool,session_calls,turn_calls
-Bash,11131,2846
-TargetLock (MCP),3594,951
-Read,1374,244
-Write,736,189
-Android device (MCP),174,0
-Grep,123,60
-SubagentHandback,119,30
-Edit,115,3
-Agent,111,23
-ToolSearch,97,47
+Bash,12163,3754
+TargetLock (MCP),4218,1432
+Read,1481,347
+Write,856,298
+Android device (MCP),175,1
+Edit,134,17
+SubagentHandback,128,35
+Grep,127,64
+Agent,120,32
+ToolSearch,112,62
 PowerShell,13,1
 SendMessage,12,7
-TaskStop,10,4
+TaskStop,11,5
 WebFetch,8,0
 Glob,6,3
 AskUserQuestion,6,0

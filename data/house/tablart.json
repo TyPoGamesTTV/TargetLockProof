@@ -1,18 +1,18 @@
 {
   "project": "TablArt",
-  "as_of_utc": "2026-12-01T19:01:17.408Z",
+  "as_of_utc": "2026-12-02T12:09:30.685Z",
   "first_event_utc": "2026-11-11T00:44:19.695Z",
   "sessions": 4,
   "sessions_by_model": {
     "claude-opus-5-5": 4
   },
   "totals": {
-    "tool_calls": 25121,
-    "prompts": 1202,
-    "compacts": 52,
-    "targetlock_calls": 5200,
-    "targetlock_failed": 95,
-    "targetlock_failed_pct": 1.83
+    "tool_calls": 26038,
+    "prompts": 1244,
+    "compacts": 56,
+    "targetlock_calls": 5340,
+    "targetlock_failed": 98,
+    "targetlock_failed_pct": 1.84
   },
   "longest_session": {
     "session": "58e6931e",
@@ -33,7 +33,7 @@
     "still_running": false
   },
   "turns": {
-    "total": 1005,
+    "total": 1042,
     "over_1h": 6,
     "over_10h": 0,
     "over_24h": 0,
@@ -42,28 +42,29 @@
   "tracker": {
     "created_by_the_agent": {
       "note": 16,
-      "decision": 112,
-      "task": 35,
-      "truth": 142,
+      "decision": 113,
+      "task": 38,
+      "truth": 143,
       "doc": 6,
       "feature": 41,
       "howto": 15,
-      "bug": 60,
-      "idea": 50,
+      "bug": 62,
+      "idea": 52,
       "value": 5
     },
     "closed_by_the_agent": {
-      "task": 29,
-      "finding": 822,
+      "task": 30,
+      "finding": 847,
       "feature": 36,
-      "bug": 45,
+      "bug": 47,
       "note": 10,
       "idea": 31
     },
     "critic_findings_by_outcome": {
-      "duplicate": 4,
-      "fixed": 755,
-      "moved": 32,
+      "duplicate": 5,
+      "fixed": 774,
+      "moved": 37,
+      "open": 4,
       "rejected": 29
     }
   },
@@ -77,22 +78,22 @@
       "revert_commits": 0
     },
     "scored_up_caught_by_the_harness": {
-      "critic_findings_fixed": 755,
+      "critic_findings_fixed": 774,
       "critic_findings_rejected_with_a_reason": 29,
       "own_closed_items_reopened": 4,
       "duplicates_it_filed": 4,
       "of_which_it_closed_itself": 4
     },
     "on_task": {
-      "commits": 471,
-      "commits_naming_a_tracked_item": 406,
+      "commits": 477,
+      "commits_naming_a_tracked_item": 412,
       "features_it_created": 41,
       "traced_to_a_request_automatically": 35,
-      "rulings_it_recorded": 254,
-      "carrying_the_owners_words_or_answer": 227
+      "rulings_it_recorded": 256,
+      "carrying_the_owners_words_or_answer": 229
     },
     "context_rot": {
-      "questions_asked": 121,
+      "questions_asked": 123,
       "asked_twice": 0
     }
   }
