@@ -35,9 +35,9 @@ was taken at 2026-12-01 19:01 UTC, while the turn was still running. Its numbers
 | Commits | 272 | 57 |
 | Size of the state summary given back after each compaction | 6,823 to 7,928 characters | 6,896 to 7,828 characters |
 
-The model was Claude Opus 5.5 at effort `xhigh` for most of the session. One more model or effort switch is recorded on
-Dec 2 at 07:41, inside the turn, and at the snapshot the session's model was `claude-fable-5-2`. All three switches
-are in `data/session.json`. The session id `1a78a994-77a4-47d0-be6b-49f8ed0a0686` is the same from the first event to
+The model was Claude Opus 5.5 at effort `xhigh` for most of the session, including the first 52.8 hours of the turn.
+On Dec 2 at 07:41 the developers moved it up to Claude Fable 5.2 (`claude-fable-5-2`) mid-turn, and the turn carried
+on without stopping. That switch and two earlier ones on Nov 29 are in `data/session.json`. The session id `1a78a994-77a4-47d0-be6b-49f8ed0a0686` is the same from the first event to
 the last. It was never cleared.
 
 ## Drift, and how it was scored
