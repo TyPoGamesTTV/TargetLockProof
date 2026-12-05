@@ -29,7 +29,7 @@ still open. Their numbers are in the git history.)
 | Longest pause | 174 min | **10 min** |
 | Compactions | **103** | **48** (about one every 71 min) |
 | Stops (the agent ending a turn) | 70 | **1**, the one that ended it |
-| Prompts from the developer | 256 | 1, then 43 more sent while it worked |
+| Prompts (the developer's messages and task notifications, see Limits) | 256 | 1, then 43 more while it worked |
 | Tool calls | 21,070 | 6,061 |
 | Subagents started | 130 | 32 |
 | TargetLock calls (failed) | 4,716 (75, 1.6%) | 1,438 (3, 0.2%) |
@@ -207,7 +207,11 @@ compactions, and 48 of the compactions are in the turn.
 - **What kind of start it was, before Dec 1.** From Dec 1 each start records its kind (24 of the compactions). Before
   that it's worked out: the first start is the startup, a start after a session end is a resume, and every other start
   is a compaction.
-- **The turn wasn't unattended.** The developers sent 43 messages while it worked, and it took them without stopping.
+- **Prompts aren't all the developer's.** Claude Code reports a task notification (a background command or a subagent
+  finishing) through the same hook as a typed message, and the event log keeps no text, so the prompt counts here are
+  both together. We found this on Dec 6, after the earlier versions had called them all the developer's.
+- **The turn wasn't unattended.** 43 more prompts (messages and notifications) came in while it worked, and it took
+  them without stopping.
   It never tried to stop until the end: its one stop event, after 56.9 hours, is the one that ended it. TargetLock can
   hold a stop back to keep the agent on queued work, but it never did in this turn.
 
