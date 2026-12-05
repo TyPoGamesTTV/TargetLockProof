@@ -99,3 +99,8 @@ n,at_utc,source,source_recorded,brief_chars,minutes_since_previous_start,in_turn
 98,2026-12-02T01:44:05.862Z,compact,yes,6958,194,yes
 99,2026-12-02T03:56:49.248Z,compact,yes,6982,133,yes
 100,2026-12-02T05:41:19.237Z,compact,yes,7099,104,yes
+101,2026-12-02T15:22:30.468Z,compact,yes,7710,581,no
+102,2026-12-02T15:39:41.469Z,compact,yes,7873,17,no
+103,2026-12-02T18:01:53.644Z,compact,yes,7213,142,no
+104,2026-12-02T18:19:21.792Z,compact,yes,7146,17,no
+105,2026-12-02T19:21:05.695Z,compact,yes,7955,62,no

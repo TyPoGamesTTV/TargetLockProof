@@ -1,28 +1,28 @@
 {
   "project": "Colour Studio",
-  "as_of_utc": "2026-12-02T12:09:30.685Z",
+  "as_of_utc": "2026-12-05T00:08:36.877Z",
   "first_event_utc": "2026-10-26T05:46:10.500Z",
-  "sessions": 29,
+  "sessions": 30,
   "sessions_by_model": {
     "not recorded": 4,
-    "claude-opus-5-5": 15,
+    "claude-opus-5-5": 16,
     "claude-fable-5-2": 10
   },
   "totals": {
-    "tool_calls": 43907,
-    "prompts": 1053,
-    "compacts": 162,
-    "targetlock_calls": 9169,
-    "targetlock_failed": 141,
-    "targetlock_failed_pct": 1.54
+    "tool_calls": 50180,
+    "prompts": 1116,
+    "compacts": 183,
+    "targetlock_calls": 10350,
+    "targetlock_failed": 158,
+    "targetlock_failed_pct": 1.53
   },
   "longest_session": {
     "session": "1a78a994",
     "started_utc": "2026-11-25T20:51:19.729Z",
-    "working_hours": 150,
-    "wall_clock_hours": 159.3,
-    "compacts": 98,
-    "tool_calls": 19649
+    "working_hours": 159.7,
+    "wall_clock_hours": 171,
+    "compacts": 103,
+    "tool_calls": 21070
   },
   "longest_turn": {
     "session": "1a78a994",
@@ -35,68 +35,67 @@
     "still_running": false
   },
   "turns": {
-    "total": 551,
-    "over_1h": 87,
-    "over_10h": 2,
+    "total": 559,
+    "over_1h": 95,
+    "over_10h": 6,
     "over_24h": 1,
-    "with_a_compact": 61
+    "with_a_compact": 68
   },
   "tracker": {
     "created_by_the_agent": {
-      "decision": 154,
+      "decision": 173,
       "note": 34,
       "finding": 16,
-      "idea": 70,
-      "bug": 173,
-      "feature": 112,
-      "task": 83,
+      "idea": 73,
+      "bug": 185,
+      "feature": 126,
+      "task": 99,
       "doc": 11,
-      "truth": 209,
-      "value": 12,
+      "truth": 225,
+      "value": 18,
       "howto": 1
     },
     "closed_by_the_agent": {
-      "feature": 85,
-      "idea": 77,
-      "bug": 95,
-      "note": 40,
-      "finding": 880,
-      "task": 61
+      "feature": 99,
+      "idea": 78,
+      "bug": 105,
+      "note": 42,
+      "finding": 1064,
+      "task": 73
     },
     "critic_findings_by_outcome": {
       "duplicate": 4,
-      "fixed": 1088,
-      "moved": 65,
-      "open": 4,
-      "rejected": 72
+      "fixed": 1243,
+      "moved": 83,
+      "rejected": 82
     }
   },
   "drift": {
     "scored_down_corrected_by_a_human": {
       "fixes_sent_back": 25,
       "closed_items_reopened": 0,
-      "checks_failed_at_sign_off": 0,
+      "checks_failed_at_sign_off": 1,
       "items_dropped_or_rejected": 5,
       "sign_offs": 247,
       "revert_commits": 0
     },
     "scored_up_caught_by_the_harness": {
-      "critic_findings_fixed": 1088,
-      "critic_findings_rejected_with_a_reason": 72,
-      "own_closed_items_reopened": 16,
+      "critic_findings_fixed": 1243,
+      "critic_findings_rejected_with_a_reason": 82,
+      "own_closed_items_reopened": 17,
       "duplicates_it_filed": 6,
       "of_which_it_closed_itself": 6
     },
     "on_task": {
-      "commits": 826,
-      "commits_naming_a_tracked_item": 750,
-      "features_it_created": 112,
-      "traced_to_a_request_automatically": 98,
-      "rulings_it_recorded": 363,
-      "carrying_the_owners_words_or_answer": 336
+      "commits": 906,
+      "commits_naming_a_tracked_item": 829,
+      "features_it_created": 126,
+      "traced_to_a_request_automatically": 112,
+      "rulings_it_recorded": 398,
+      "carrying_the_owners_words_or_answer": 371
     },
     "context_rot": {
-      "questions_asked": 266,
+      "questions_asked": 289,
       "asked_twice": 1
     }
   }

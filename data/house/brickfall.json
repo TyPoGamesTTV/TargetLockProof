@@ -1,6 +1,6 @@
 {
   "project": "Brickfall",
-  "as_of_utc": "2026-12-02T12:09:30.685Z",
+  "as_of_utc": "2026-12-05T00:08:36.877Z",
   "first_event_utc": "2026-10-24T11:00:14.213Z",
   "sessions": 183,
   "sessions_by_model": {
@@ -9,12 +9,12 @@
     "claude-fable-5-2": 3
   },
   "totals": {
-    "tool_calls": 92887,
-    "prompts": 3847,
-    "compacts": 128,
-    "targetlock_calls": 18779,
-    "targetlock_failed": 214,
-    "targetlock_failed_pct": 1.14
+    "tool_calls": 93201,
+    "prompts": 3856,
+    "compacts": 129,
+    "targetlock_calls": 18829,
+    "targetlock_failed": 216,
+    "targetlock_failed_pct": 1.15
   },
   "longest_session": {
     "session": "9e0bad66",
@@ -35,7 +35,7 @@
     "still_running": false
   },
   "turns": {
-    "total": 2586,
+    "total": 2595,
     "over_1h": 51,
     "over_10h": 0,
     "over_24h": 0,
@@ -45,28 +45,28 @@
     "created_by_the_agent": {
       "note": 52,
       "feature": 227,
-      "decision": 499,
-      "finding": 195,
-      "bug": 625,
+      "decision": 500,
+      "finding": 197,
+      "bug": 626,
       "idea": 198,
       "task": 133,
       "design": 1,
       "doc": 25,
-      "truth": 508
+      "truth": 512
     },
     "closed_by_the_agent": {
       "feature": 200,
       "bug": 591,
       "note": 30,
       "idea": 262,
-      "finding": 1151,
+      "finding": 1154,
       "task": 110
     },
     "critic_findings_by_outcome": {
       "duplicate": 13,
-      "fixed": 1918,
+      "fixed": 1921,
       "moved": 91,
-      "open": 5,
+      "open": 4,
       "parked": 48,
       "rejected": 109
     }
@@ -81,19 +81,19 @@
       "revert_commits": 0
     },
     "scored_up_caught_by_the_harness": {
-      "critic_findings_fixed": 1918,
+      "critic_findings_fixed": 1921,
       "critic_findings_rejected_with_a_reason": 109,
       "own_closed_items_reopened": 23,
       "duplicates_it_filed": 157,
       "of_which_it_closed_itself": 157
     },
     "on_task": {
-      "commits": 1571,
-      "commits_naming_a_tracked_item": 1512,
+      "commits": 1575,
+      "commits_naming_a_tracked_item": 1516,
       "features_it_created": 227,
       "traced_to_a_request_automatically": 189,
-      "rulings_it_recorded": 1007,
-      "carrying_the_owners_words_or_answer": 721
+      "rulings_it_recorded": 1012,
+      "carrying_the_owners_words_or_answer": 726
     },
     "context_rot": {
       "questions_asked": 453,

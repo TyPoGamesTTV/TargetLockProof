@@ -1,18 +1,19 @@
 {
   "project": "TablArt",
-  "as_of_utc": "2026-12-02T12:09:30.685Z",
+  "as_of_utc": "2026-12-05T00:08:36.877Z",
   "first_event_utc": "2026-11-11T00:44:19.695Z",
-  "sessions": 4,
+  "sessions": 5,
   "sessions_by_model": {
-    "claude-opus-5-5": 4
+    "claude-opus-5-5": 4,
+    "claude-fable-5-2": 1
   },
   "totals": {
-    "tool_calls": 26038,
-    "prompts": 1244,
-    "compacts": 56,
-    "targetlock_calls": 5340,
-    "targetlock_failed": 98,
-    "targetlock_failed_pct": 1.84
+    "tool_calls": 28658,
+    "prompts": 1385,
+    "compacts": 67,
+    "targetlock_calls": 5803,
+    "targetlock_failed": 105,
+    "targetlock_failed_pct": 1.81
   },
   "longest_session": {
     "session": "58e6931e",
@@ -33,8 +34,8 @@
     "still_running": false
   },
   "turns": {
-    "total": 1042,
-    "over_1h": 6,
+    "total": 1159,
+    "over_1h": 7,
     "over_10h": 0,
     "over_24h": 0,
     "with_a_compact": 5
@@ -42,29 +43,28 @@
   "tracker": {
     "created_by_the_agent": {
       "note": 16,
-      "decision": 113,
+      "decision": 115,
       "task": 38,
-      "truth": 143,
+      "truth": 145,
       "doc": 6,
-      "feature": 41,
-      "howto": 15,
-      "bug": 62,
-      "idea": 52,
+      "feature": 42,
+      "howto": 17,
+      "bug": 66,
+      "idea": 56,
       "value": 5
     },
     "closed_by_the_agent": {
-      "task": 30,
-      "finding": 847,
-      "feature": 36,
-      "bug": 47,
+      "task": 34,
+      "finding": 923,
+      "feature": 39,
+      "bug": 54,
       "note": 10,
-      "idea": 31
+      "idea": 32
     },
     "critic_findings_by_outcome": {
-      "duplicate": 5,
-      "fixed": 774,
-      "moved": 37,
-      "open": 4,
+      "duplicate": 6,
+      "fixed": 844,
+      "moved": 42,
       "rejected": 29
     }
   },
@@ -78,22 +78,22 @@
       "revert_commits": 0
     },
     "scored_up_caught_by_the_harness": {
-      "critic_findings_fixed": 774,
+      "critic_findings_fixed": 844,
       "critic_findings_rejected_with_a_reason": 29,
-      "own_closed_items_reopened": 4,
+      "own_closed_items_reopened": 5,
       "duplicates_it_filed": 4,
       "of_which_it_closed_itself": 4
     },
     "on_task": {
-      "commits": 477,
-      "commits_naming_a_tracked_item": 412,
-      "features_it_created": 41,
-      "traced_to_a_request_automatically": 35,
-      "rulings_it_recorded": 256,
-      "carrying_the_owners_words_or_answer": 229
+      "commits": 498,
+      "commits_naming_a_tracked_item": 433,
+      "features_it_created": 42,
+      "traced_to_a_request_automatically": 36,
+      "rulings_it_recorded": 260,
+      "carrying_the_owners_words_or_answer": 233
     },
     "context_rot": {
-      "questions_asked": 123,
+      "questions_asked": 126,
       "asked_twice": 0
     }
   }
