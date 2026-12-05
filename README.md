@@ -45,9 +45,13 @@ cleared.
 ## How the session ended
 
 It ended on **2 December at 23:49 UTC, after 171.0 hours** (159.7 of them working). Still on Fable, the agent ended a
-turn at 23:48, the session was closed 30 seconds later, and a fresh session (a new id, on Opus) started three minutes
-after that. The developer's own words: "it naturally stopped, we did a model switch to fable for a hard bit and fable
-stopped". We had hoped it would pass 9 days (216 hours). It fell 45 hours short, and we say so.
+turn at 23:48. The developers then closed the session themselves, 30 seconds later, and started a fresh one (a new id,
+on Opus) three minutes after that. In the developer's words: "The agent stopped, and there was all those days of
+updates pending, so we closed, updated and chose to start with a fresh session, simply to test something (Would the
+output change with a fresh session) so the stopped turn was the agent, the session was us. and the result
+was...no nothing changed, which means the compacts had no visible effect."
+
+We had hoped it would pass 9 days (216 hours). It fell 45 hours short, by our own choice, and we say so.
 
 Every gap of more than 30 minutes in the session, with its length. In each one the session stayed open and waited.
 After the Nov 27 17:55 one it was closed and resumed on the same id 8 seconds later, the session's only resume.
